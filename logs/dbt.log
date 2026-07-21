@@ -1,0 +1,136 @@
+[0m20:09:13.314497 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000216511797F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000216538B7ED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000216538B7B10>]}
+
+
+============================== 20:09:13.729930 | ca6d4846-2d1f-449a-a321-0bb64ec2bf23 ==============================
+[0m20:09:13.729930 [info ] [MainThread]: Running with dbt=1.12.0
+[0m20:09:13.733182 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'maximum_seed_size_mib': '1', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\klace\\.dbt', 'use_colors': 'True', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'invocation_command': 'dbt init', 'log_path': 'logs'}
+[0m20:09:15.026840 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\klace\.dbt
+[0m21:07:48.504582 [debug] [MainThread]: Starter project path: C:\Users\klace\AppData\Local\pypoetry\Cache\virtualenvs\studyng-dbt-u0n6NkV8-py3.13\Lib\site-packages\dbt\include\starter_project
+[0m21:07:50.123931 [info ] [MainThread]: Setting up your profile.
+[0m21:09:40.096946 [info ] [MainThread]: Profile northwind written to C:\Users\klace\.dbt\profiles.yml using target's profile_template.yml and your supplied values.
+[0m21:09:40.207771 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m21:09:40.210921 [info ] [MainThread]: dbt version: 1.12.0
+[0m21:09:40.212360 [info ] [MainThread]: python version: 3.13.5
+[0m21:09:40.213579 [info ] [MainThread]: python path: C:\Users\klace\AppData\Local\pypoetry\Cache\virtualenvs\studyng-dbt-u0n6NkV8-py3.13\Scripts\python.exe
+[0m21:09:40.214910 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m21:09:40.334643 [info ] [MainThread]: Using profiles dir at C:\Users\klace\.dbt
+[0m21:09:40.335908 [info ] [MainThread]: Using profiles.yml file at C:\Users\klace\.dbt\profiles.yml
+[0m21:09:40.337437 [info ] [MainThread]: Using dbt_project.yml file at D:\curso-dbt\studyng-dbt\northwind\dbt_project.yml
+[0m21:09:40.366975 [info ] [MainThread]: adapter type: postgres
+[0m21:09:40.368878 [info ] [MainThread]: adapter version: 1.11.0
+[0m21:09:40.745570 [info ] [MainThread]: Configuration:
+[0m21:09:40.747007 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m21:09:40.748502 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m21:09:40.749845 [info ] [MainThread]: Required dependencies:
+[0m21:09:40.751172 [debug] [MainThread]: Executing "git --help"
+[0m21:09:40.847042 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m21:09:40.848804 [debug] [MainThread]: STDERR: "b''"
+[0m21:09:40.850114 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m21:09:40.851304 [info ] [MainThread]: Connection:
+[0m21:09:40.852352 [info ] [MainThread]:   host: northwind.cxe8my4oa4p0.us-east-2.rds.amazonaws.com
+[0m21:09:40.853185 [info ] [MainThread]:   port: 5432
+[0m21:09:40.854060 [info ] [MainThread]:   user: postgres
+[0m21:09:40.855014 [info ] [MainThread]:   database: northwind
+[0m21:09:40.855829 [info ] [MainThread]:   schema: public
+[0m21:09:40.856911 [info ] [MainThread]:   connect_timeout: 10
+[0m21:09:40.858081 [info ] [MainThread]:   role: None
+[0m21:09:40.859019 [info ] [MainThread]:   search_path: None
+[0m21:09:40.860089 [info ] [MainThread]:   keepalives_idle: 0
+[0m21:09:40.861980 [info ] [MainThread]:   sslmode: None
+[0m21:09:40.864191 [info ] [MainThread]:   sslcert: None
+[0m21:09:40.865754 [info ] [MainThread]:   sslkey: None
+[0m21:09:40.866615 [info ] [MainThread]:   sslrootcert: None
+[0m21:09:40.867820 [info ] [MainThread]:   application_name: dbt
+[0m21:09:40.869191 [info ] [MainThread]:   autocommit: False
+[0m21:09:40.870365 [info ] [MainThread]:   retries: 1
+[0m21:09:40.872060 [info ] [MainThread]: Registered adapter: postgres=1.11.0
+[0m21:09:41.511439 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m21:09:44.061049 [debug] [MainThread]: Using postgres connection "debug"
+[0m21:09:44.712826 [debug] [MainThread]: On debug: select 1 as id
+[0m21:09:44.714086 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m21:09:47.285283 [debug] [MainThread]: SQL status: SELECT 1 in 2.570 seconds
+[0m21:09:47.287449 [debug] [MainThread]: On debug: Close
+[0m21:09:47.288492 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m21:09:47.289437 [info ] [MainThread]: [32mAll checks passed![0m
+[0m21:09:47.290377 [info ] [MainThread]: Your new dbt project "northwind" was created!
+Initialized new project in D:\curso-dbt\studyng-dbt\northwind\northwind
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m21:09:47.292768 [debug] [MainThread]: Command `dbt init` succeeded at 21:09:47.292346 after 3634.33 seconds
+[0m21:09:47.293614 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m21:09:47.294671 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000216539BF5C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021655228B90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021654C2F350>]}
+[0m21:09:47.295931 [debug] [MainThread]: Flushing usage events
+[0m21:09:48.452419 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:09:59.139467 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001AE85F65550>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001AE886BBED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001AE886BB750>]}
+
+
+============================== 21:09:59.146929 | db6ecee4-53f2-4697-bb72-3e05e7c654d5 ==============================
+[0m21:09:59.146929 [info ] [MainThread]: Running with dbt=1.12.0
+[0m21:09:59.148171 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\klace\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'invocation_command': 'dbt debug', 'log_path': 'logs'}
+[0m21:09:59.194422 [info ] [MainThread]: dbt version: 1.12.0
+[0m21:09:59.195562 [info ] [MainThread]: python version: 3.13.5
+[0m21:09:59.196658 [info ] [MainThread]: python path: C:\Users\klace\AppData\Local\pypoetry\Cache\virtualenvs\studyng-dbt-u0n6NkV8-py3.13\Scripts\python.exe
+[0m21:09:59.197461 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m21:09:59.306701 [info ] [MainThread]: Using profiles dir at C:\Users\klace\.dbt
+[0m21:09:59.307821 [info ] [MainThread]: Using profiles.yml file at C:\Users\klace\.dbt\profiles.yml
+[0m21:09:59.308829 [info ] [MainThread]: Using dbt_project.yml file at D:\curso-dbt\studyng-dbt\dbt_project.yml
+[0m21:09:59.311209 [info ] [MainThread]: adapter type: postgres
+[0m21:09:59.311991 [info ] [MainThread]: adapter version: 1.11.0
+[0m21:09:59.312738 [info ] [MainThread]: Configuration:
+[0m21:09:59.313737 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m21:09:59.315011 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m21:09:59.316218 [info ] [MainThread]: Required dependencies:
+[0m21:09:59.317446 [debug] [MainThread]: Executing "git --help"
+[0m21:09:59.393176 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m21:09:59.394135 [debug] [MainThread]: STDERR: "b''"
+[0m21:09:59.394897 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m21:09:59.395902 [info ] [MainThread]: Connection:
+[0m21:09:59.397118 [info ] [MainThread]:   host: northwind.cxe8my4oa4p0.us-east-2.rds.amazonaws.com
+[0m21:09:59.398100 [info ] [MainThread]:   port: 5432
+[0m21:09:59.399149 [info ] [MainThread]:   user: postgres
+[0m21:09:59.400018 [info ] [MainThread]:   database: northwind
+[0m21:09:59.400842 [info ] [MainThread]:   schema: public
+[0m21:09:59.401859 [info ] [MainThread]:   connect_timeout: 10
+[0m21:09:59.402900 [info ] [MainThread]:   role: None
+[0m21:09:59.403852 [info ] [MainThread]:   search_path: None
+[0m21:09:59.404890 [info ] [MainThread]:   keepalives_idle: 0
+[0m21:09:59.405788 [info ] [MainThread]:   sslmode: None
+[0m21:09:59.406639 [info ] [MainThread]:   sslcert: None
+[0m21:09:59.407703 [info ] [MainThread]:   sslkey: None
+[0m21:09:59.408760 [info ] [MainThread]:   sslrootcert: None
+[0m21:09:59.409641 [info ] [MainThread]:   application_name: dbt
+[0m21:09:59.410399 [info ] [MainThread]:   autocommit: False
+[0m21:09:59.411154 [info ] [MainThread]:   retries: 1
+[0m21:09:59.412296 [info ] [MainThread]: Registered adapter: postgres=1.11.0
+[0m21:09:59.814352 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m21:09:59.912260 [debug] [MainThread]: Using postgres connection "debug"
+[0m21:09:59.913358 [debug] [MainThread]: On debug: select 1 as id
+[0m21:09:59.914044 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m21:10:02.498503 [debug] [MainThread]: SQL status: SELECT 1 in 2.584 seconds
+[0m21:10:02.500790 [debug] [MainThread]: On debug: Close
+[0m21:10:02.501721 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m21:10:02.503145 [info ] [MainThread]: [31m1 check failed:[0m
+[0m21:10:02.504066 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <D:\curso-dbt\studyng-dbt\dbt_project.yml> not found
+
+[0m21:10:02.505669 [debug] [MainThread]: Command `dbt debug` failed at 21:10:02.505418 after 3.68 seconds
+[0m21:10:02.506389 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m21:10:02.507079 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001AE88C9CD60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001AE8884B770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001AE8876F9B0>]}
+[0m21:10:02.507828 [debug] [MainThread]: Flushing usage events
+[0m21:10:03.620507 [debug] [MainThread]: An error was encountered while trying to flush usage events
